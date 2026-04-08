@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+*.user
+
+# Environment
+.env
+.env.local
+*.Development.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Docker volumes
+postgres_data/

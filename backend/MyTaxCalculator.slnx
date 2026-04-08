@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyTaxCalculator.Api/MyTaxCalculator.Api.csproj" />
+    <Project Path="src/MyTaxCalculator.Application/MyTaxCalculator.Application.csproj" />
+    <Project Path="src/MyTaxCalculator.Domain/MyTaxCalculator.Domain.csproj" />
+    <Project Path="src/MyTaxCalculator.Infrastructure/MyTaxCalculator.Infrastructure.csproj" />
+  </Folder>
+</Solution>
